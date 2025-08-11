@@ -2,7 +2,7 @@
 
   link to website -  https://rescuehub.netlify.app/
 
- <h1>Team name: Ctrl c + ctrl v </h1>
+ <h1>Team name: We Code </h1>
 Project name: Rescue hub
 Team members
 1. Arun m
